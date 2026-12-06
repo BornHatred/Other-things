@@ -32,11 +32,12 @@
         $\color{#FF0088}{\text{​Fundamental paper education}}$ : All teachers x Miss Bloomie | Alice x Oliver <br>
         $\color{#FF0088}{\text{​Hazbin hotel / Helluva boss}}$ <br>
         $\color{#FF0088}{\text{​Sans AU}}$ : All x Killer sans <br>
-        $\color{#FF0088}{\text{​Personality tyep shittt: enneagram, MBTI, blablabla}}$ <br> 
+        $\color{#FF0088}{\text{​Personality tyep shittt}}$ : enneagram, MBTI, blablabla <br> 
         $\color{#FF0088}{\text{​Etc...}}$ as in little interest in those </p>
       </details>
     </td>
   </tr>
+   $\color{#FF8AC8}{\text{​I respect most ships!! Since I don't really care about it, except my fav ones}}$
 </table>
 
 <img width="240" height="20" alt="l61mbq" src="https://github.com/user-attachments/assets/29ef0a13-4aa8-4cf4-989b-3814edcc12da" />
