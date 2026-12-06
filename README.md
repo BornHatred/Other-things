@@ -9,7 +9,7 @@
 <div align="left"> 
   <img width="150" alt="1x" src="https://github.com/user-attachments/assets/da1aa0ee-aeb0-4c4c-a8cf-1ebd051decf3" align="left" />
 
-<big>$\color{#FFE6F3}{\text{​˚₊‧꒰ა 𝗠𝘆 𝗳𝗮𝘃𝗼𝗿𝗶𝘁𝗲 𝗔𝗙𝗞 𝘀𝗽𝗼𝘁𝘀 ໒꒱‧₊˚}}$</big>
+<img width="20" height="20" alt="bzkkdn" src="https://github.com/user-attachments/assets/235a0dee-9eba-4615-99a2-c5735f5fa5ba" /> <big>$\color{#FFE6F3}{\text{​˚₊‧꒰ა 𝗠𝘆 𝗳𝗮𝘃𝗼𝗿𝗶𝘁𝗲 𝗔𝗙𝗞 𝘀𝗽𝗼𝘁𝘀 ໒꒱‧₊˚}}$</big>
 
 ${\text{\color{#fff2fa} Safe}}$ ${\text{\color{#ffe9f6}Vietnamese}}$ ${\text{\color{#ffdfef}(Main)}}$ ${\text{\color{#ffd6ec} -}}$ ${\text{\color{#ffcde7}Roblox}}$ ${\text{\color{#ffc3e4}Area}}$ ${\text{\color{#ffbae0}and}}$ ${\text{\color{#ffb2dd}fixed}}$ ${\text{\color{#ffaada}near}}$ ${\text{\color{#ffa2d8}a}}$ ${\text{\color{#ff9ad5}tree}}$ ${\text{\color{#ff92d3}or}}$ ${\text{\color{#ff8ad0}something}}$<br>
 ${\text{\color{#fff2fa} Safe}}$ ${\text{\color{#ffebf7}Server}}$ ${\text{\color{#ffe5f4} -}}$ ${\text{\color{#ffdef1}The}}$ ${\text{\color{#ffd7ee}place}}$ ${\text{\color{#ffd0eb}between}}$ ${\text{\color{#ffc8e8}bakery}}$ ${\text{\color{#ffc1e4}and}}$ ${\text{\color{#ffbae0}library}}$ ${\text{\color{#ffb4de}or}}$ ${\text{\color{#ffaedc}next}}$ ${\text{\color{#ffa8da}to}}$ ${\text{\color{#ffa2d8}the}}$ ${\text{\color{#ff9cd6}bakery}}$ ${\text{\color{#ff96d4}spot}}$ ${\text{\color{#ff90d2}near}}$ ${\text{\color{#ff8dd1}the}}$ ${\text{\color{#ff8ad0}pond}}$<br>
@@ -21,7 +21,7 @@ ${\text{\color{#fff2fa} Safe}}$ ${\text{\color{#ffebf7}Server}}$ ${\text{\color{
 <div align="right"> 
   <img width="150" alt="1x" src="https://github.com/user-attachments/assets/c8561561-2307-415c-927e-62cb7b1fc9f8" align="right" />
 
-<big>$\color{#FFE6F3}{\text{​₊✩‧₊˚౨ "𝗢𝘁𝗵𝗲𝗿 𝘀𝗼 𝘂𝗻𝗳𝘂𝗻𝗻𝘆 𝗳𝘂𝗻 𝗳𝗮𝗰𝘁𝘀 𝗹𝗲𝗹,,ৎ˚₊✩‧₊}}$</big>
+<img width="20" height="20" alt="c89841eb" src="https://github.com/user-attachments/assets/d8083314-76f9-40c3-b71c-b53ab7e8fd31" /> <big>$\color{#FFE6F3}{\text{​₊✩‧₊˚౨ "𝗢𝘁𝗵𝗲𝗿 𝘀𝗼 𝘂𝗻𝗳𝘂𝗻𝗻𝘆 𝗳𝘂𝗻 𝗳𝗮𝗰𝘁𝘀 𝗹𝗲𝗹,,ৎ˚₊✩‧₊}}$</big>
 
 ${\text{\color{#fff2fa} Slightly}}$ ${\text{\color{#ffebf7}chronically}}$ ${\text{\color{#ffe5f4}online}}$ ${\text{\color{#ffdef1}and}}$ ${\text{\color{#ffd7ee}mostly}}$ ${\text{\color{#ffd0eb}AFK}}$ ${\text{\color{#ffc9e8}alone}}$ ${\text{\color{#ffc2e4}or}}$ ${\text{\color{#ffbae0}with}}$ ${\text{\color{#ffb4dd}friends.}}$ <br> ${\text{\color{#ffadda}I}}$ ${\text{\color{#ffa7d7}LOVEEEE}}$ ${\text{\color{#ffa0d5}having}}$ ${\text{\color{#ff9ad2}someone}}$ ${\text{\color{#ff93d1}to}}$ ${\text{\color{#ff8dd0}AFK}}$ ${\text{\color{#ff8ad0}(bonus}}$ ${\text{\color{#ff8ad0}if}}$ ${\text{\color{#ff8ad0}cuddles)}}$ ${\text{\color{#ff8ad0}with}}$ ${\text{\color{#ff8ad0}me}}$<br>
 ${\text{\color{#fff2fa} And}}$ ${\text{\color{#ffebf7}since}}$ ${\text{\color{#ffe4f3}being}}$ ${\text{\color{#ffddf0}AFK}}$ ${\text{\color{#ffd5ed}/}}$ ${\text{\color{#ffceea}offtab,}}$ ${\text{\color{#ffc7e6}I}}$ ${\text{\color{#ffc0e3}usually}}$ ${\text{\color{#ffbae0}don't}}$ ${\text{\color{#ffb4dd}check}}$ ${\text{\color{#ffadda}public}}$ ${\text{\color{#ffa7d8}messages,}}$ ${\text{\color{#ffa1d5}so}}$ <br> ${\text{\color{#ff9bd3}please}}$ ${\text{\color{#ff94d1}send}}$ ${\text{\color{#ff8ed0}me}}$ ${\text{\color{#ff8ad0}a}}$ ${\text{\color{#ff8ad0}whisper!!}}$ ${\text{\color{#ff8ad0}Much}}$ ${\text{\color{#ff8ad0}appreciated}}$<br>
@@ -40,7 +40,8 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
 
 <br><br>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sunshiney&size=35&duration=6000&pause=1000&color=FF50AD&background=DC96FF00&center=true&random=true&width=435&lines=Warnings;Ships.;Verrrryyyy+important" alt="Typing SVG" /></a> <br>
+
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sunshiney&size=35&duration=6000&pause=1000&color=FF50AD&background=DC96FF00&center=true&random=true&width=435&lines=Warnings;Ships.;Verrrryyyy+important" alt="Typing SVG" /></a> <br>
 ♡⋆𐙚₊˚⊹ $\color{#FF8AC8}{\text{​I respect most ships!! Since I don't really care about it, except my fav ones}}$ 𓂃۶ৎ
 <table>
   <tr>
@@ -75,11 +76,7 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
 
 
 
-<img width="240" height="20" alt="l61mbq" src="https://github.com/user-attachments/assets/29ef0a13-4aa8-4cf4-989b-3814edcc12da" />
-
-
-
-
+<img width="240" alt="l61mbq" src="https://github.com/user-attachments/assets/29ef0a13-4aa8-4cf4-989b-3814edcc12da" />
 
 
 
