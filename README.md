@@ -48,7 +48,7 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
     <td valign="top">
       <details>
         <summary> $\color{#FF50AD}{\text{​🇫​​🇴​​🇷​​🇸​​🇭​​🇮​​🇹​​🇰​​🇪​​🇳​}}$​ </summary>
-        <p><img width="1140" height="595" alt="tierlist (2)" src="https://github.com/user-attachments/assets/a51d1aa9-1f9f-4a12-9172-2bd2adb30073" /></p> 
+        <p><img width="1140" height="595" alt="tierlist (5)" src="https://github.com/user-attachments/assets/80608888-f620-4f7a-ba4c-9d90cad5d0e2" /></p> 
         $\color{#FF0088}{\text{​i have HUGEEEE beef with 007n7 and shedletsky}}$
       </details>
     </td>
