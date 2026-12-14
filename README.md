@@ -56,7 +56,7 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
       <details>
         <summary> $\color{#FF50AD}{\text{🇩​​🇦​​🇩​​🇩​​🇾​ ​🇼​​🇴​​🇷​​🇱​​🇩​}}$ </summary>
         <p><img width="1140" height="842" alt="tierlist (3)" src="https://github.com/user-attachments/assets/e9f234de-6c2b-46d6-b5bc-a0c40954a233" /></p>
-         $\color{#FF0088}{\text{​again, i have huge beef with sprout, monoship sprout x cosmo only​}}$
+         $\color{#FF0088}{\text{​again, i have huge beef with sprout}}$ <br> $\color{#FF0088}{\text{monoship sprout x cosmo only​}}$
       </details>
     </td>
     <td valign="top">
