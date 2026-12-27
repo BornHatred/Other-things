@@ -62,12 +62,12 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
     <td valign="top">
       <details>
         <summary> $\color{#FF50AD}{\text{​🇴​​🇹​​🇭​​🇪​​🇷​ ​🇫​​🇦​​🇳​​🇩​​🇴​​🇲​​🇸}}$ </summary>
-        <p> $\color{#FF0088}{\text{​Hunter x hunter}}$ : Gon x Killua <br>
+        <p> $\color{#FF0088}{\text{​Hunter x hunter}}$ <br>
         $\color{#FF0088}{\text{​Fundamental paper education}}$ : All teachers x Miss Bloomie | Alice x Oliver <br>
         $\color{#FF0088}{\text{​Hazbin hotel / Helluva boss}}$ <br>
         $\color{#FF0088}{\text{​Sans AU}}$ : All x Killer sans <br>
         $\color{#FF0088}{\text{​Personality tyep shittt}}$ : enneagram, MBTI, blablabla <br> 
-        $\color{#FF0088}{\text{​Roblox in general}}$ : Myth, admins, I only care about 1x1x1x1 cuz I hate roblox <br>
+        $\color{#FF0088}{\text{​Roblox in general}}$ : Myth, admins, I only care about 1x1x1x1 cuz I hate roblox/gen <br>
         $\color{#FF0088}{\text{​Etc...}}$ as in little interest in those </p>
       </details>
     </td>
