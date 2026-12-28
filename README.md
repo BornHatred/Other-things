@@ -64,7 +64,6 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
         <summary> $\color{#FF50AD}{\text{​🇴​​🇹​​🇭​​🇪​​🇷​ ​🇫​​🇦​​🇳​​🇩​​🇴​​🇲​​🇸}}$ </summary>
         <p> $\color{#FF0088}{\text{​Hunter x hunter}}$ <br>
         $\color{#FF0088}{\text{​Fundamental paper education}}$ : All teachers x Miss Bloomie | Alice x Oliver <br>
-        $\color{#FF0088}{\text{​Hazbin hotel / Helluva boss}}$ <br>
         $\color{#FF0088}{\text{​Sans AU}}$ : All x Killer sans <br>
         $\color{#FF0088}{\text{​Personality tyep shittt}}$ : enneagram, MBTI, blablabla <br> 
         $\color{#FF0088}{\text{​Roblox in general}}$ : Myth, admins, I only care about 1x1x1x1 cuz I hate roblox/gen <br>
@@ -74,9 +73,9 @@ ${\text{\color{#fff2fa} I}}$ ${\text{\color{#ffebf7}LOVE}}$ ${\text{\color{#ffe4
   </tr>
 </table>
 
-
-
+<br>
 <img width="240" alt="l61mbq" src="https://github.com/user-attachments/assets/29ef0a13-4aa8-4cf4-989b-3814edcc12da" />
+<br>
 
-
+      
 
